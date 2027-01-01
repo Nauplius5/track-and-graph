@@ -55,6 +55,7 @@ import com.samco.trackandgraph.aboutpage.AboutNavKey
 import com.samco.trackandgraph.applock.AppLockNavKey
 import com.samco.trackandgraph.backupandrestore.BackupAndRestoreNavKey
 import com.samco.trackandgraph.group.GroupNavKey
+import com.samco.trackandgraph.gps.GpsNavKey
 import com.samco.trackandgraph.notes.NotesNavKey
 import com.samco.trackandgraph.reminders.ui.RemindersNavKey
 import com.samco.trackandgraph.ui.theming.TnGComposeTheme
@@ -104,6 +105,11 @@ fun MenuDrawerContent(
             title = stringResource(R.string.home),
             icon = painterResource(R.drawable.home_menu_icon)
         ) { onNavigate(GroupNavKey()) }
+
+        MenuItem(
+            title = stringResource(R.string.gps_tracking),
+            icon = painterResource(R.drawable.ic_gps)
+        ) { onNavigate(GpsNavKey) }
 
         MenuItem(
             modifier = Modifier.testTag("remindersMenuItem"),
