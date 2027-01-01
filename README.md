@@ -29,7 +29,7 @@ An android app for tracking personal data and creating custom graphs. Check out 
 </p>
 
 # Privacy Policy
-This app does not record any of your personal information, anything you track or anything you do in the app. Nothing is recorded or stored anywhere online by this app or any third party library used by this app. You can however easily backup your data at any time to your own device or cloud storage service from within the app.
+This app stores the things you track and your GPS traces on your device. GPS traces are kept in the app's private local storage and are not uploaded by this app or any third party library used by this app. You can back up your app database to your own device or cloud storage service from within the app; GPS traces are stored separately and are not included in database backups.
 
 # Contributing
 Small contributions are welcome but I would prefer if you could raise an issue first to discuss the changes you would like to make. 

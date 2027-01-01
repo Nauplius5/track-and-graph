@@ -652,4 +652,19 @@
     <string name="invalid_lua_graph_package">Could not import this Lua graph package</string>
     <string name="lua_graph_package_installed">Package: %1$s</string>
     <string name="graph_catalog_load_failed">Could not load additional graphs. Built-in graphs are still available.</string>
+    <string name="gps_tracking">GPS tracking</string>
+    <string name="gps_start">Start</string>
+    <string name="gps_stop">Stop</string>
+    <string name="gps_recording">Recording</string>
+    <string name="gps_not_recording">Not recording</string>
+    <string name="gps_no_trace">No GPS trace yet. Tap Start to record your route.</string>
+    <string name="gps_location_permission_required">Location permission is required to record a GPS trace.</string>
+    <string name="gps_trace_points">%1$d points</string>
+    <string name="gps_map_description">Map of the recorded GPS route</string>
+    <string name="gps_map_placeholder">Your route will appear here</string>
+    <string name="gps_storage_note">Traces are stored only on this device.</string>
+    <string name="gps_notification_channel_name">GPS recording</string>
+    <string name="gps_recording_notification_title">GPS recording in progress</string>
+    <string name="gps_recording_notification_text">Your route is being saved on this device</string>
+    <string name="gps_coordinates">%1$.5f, %2$.5f</string>
 </resources>

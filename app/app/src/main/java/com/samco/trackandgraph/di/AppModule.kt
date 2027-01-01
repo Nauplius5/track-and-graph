@@ -33,6 +33,8 @@ import com.samco.trackandgraph.downloader.FileDownloader
 import com.samco.trackandgraph.downloader.FileDownloaderImpl
 import com.samco.trackandgraph.graphstatview.functions.aggregation.GlobalAggregationPreferences
 import com.samco.trackandgraph.graphstatview.functions.helpers.TimeHelper
+import com.samco.trackandgraph.gps.FileGpsTraceStorage
+import com.samco.trackandgraph.gps.GpsTraceStorage
 import com.samco.trackandgraph.localisation.AndroidAppLocaleProvider
 import com.samco.trackandgraph.localisation.AppLocaleProvider
 import com.samco.trackandgraph.navigation.PendingIntentProvider
@@ -120,6 +122,10 @@ class AppModule {
     @Provides
     @Singleton
     fun provideFileStore(impl: FileCacheImpl): FileCache = impl
+
+    @Provides
+    @Singleton
+    fun provideGpsTraceStorage(impl: FileGpsTraceStorage): GpsTraceStorage = impl
 
     @Provides
     @Singleton

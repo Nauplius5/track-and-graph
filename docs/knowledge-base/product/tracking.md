@@ -31,3 +31,9 @@ Database encryption is a longer-term goal. The intended trade-off is
 user-held credentials with no server recovery. Losing the password could
 mean losing access permanently. [App lock](app-lock.md) provides a different
 protection today.
+
+## GPS traces
+
+GPS routes are separate from numeric tracker data points. They are stored in
+app-private JSON storage, not in the Room database, and are not included in
+database backups or tracker CSV exports.

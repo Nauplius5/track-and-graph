@@ -48,6 +48,8 @@ import com.samco.trackandgraph.graphstatinput.GraphStatInputNavKey
 import com.samco.trackandgraph.graphstatinput.GraphStatInputScreen
 import com.samco.trackandgraph.group.GroupNavKey
 import com.samco.trackandgraph.group.GroupScreen
+import com.samco.trackandgraph.gps.GpsNavKey
+import com.samco.trackandgraph.gps.GpsScreen
 import com.samco.trackandgraph.notes.NotesNavKey
 import com.samco.trackandgraph.notes.NotesScreen
 import com.samco.trackandgraph.navigation.popLastIfNotRoot
@@ -122,6 +124,10 @@ fun NavigationHost(
 
             is NotesNavKey -> NavEntry(destination) {
                 NotesScreen(destination)
+            }
+
+            is GpsNavKey -> NavEntry(destination) {
+                GpsScreen(destination)
             }
 
             is RemindersNavKey -> NavEntry(destination) {
